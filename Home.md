@@ -17,4 +17,4 @@
 ![Stack](https://pp.userapi.com/c637731/v637731838/3b3e4/WlH4tx5GD_E.jpg)
 
 ### ER-диаграмма БД:
-![er](https://pp.userapi.com/c637731/v637731838/3b404/WpC_rw2Ofyc.jpg)
+![er](https://pp.userapi.com/c604825/v604825844/36660/-ivFIkWP6_8.jpg)
