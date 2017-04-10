@@ -14,7 +14,7 @@
 А часто ли у вас возникает такая пустота? Может и её можно заполнить этой увлекательной игрой?
 
 ### Стек-технологий:
-![Stack](https://pp.userapi.com/c637731/v637731838/3b3e4/WlH4tx5GD_E.jpg)
+![Stack](https://pp.userapi.com/c837328/v837328838/30a49/NsJ6TTXnmAU.jpg)
 
 ### ER-диаграмма БД:
 ![er](https://pp.userapi.com/c604825/v604825844/36660/-ivFIkWP6_8.jpg)
